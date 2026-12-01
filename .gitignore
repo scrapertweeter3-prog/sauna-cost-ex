@@ -1,0 +1,6 @@
+/tmp
+/_build
+/deps
+/erl_crash.dump
+mix.lock
+*.tar
